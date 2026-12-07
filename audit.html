@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zen Social Club – SEO Audit &amp; Growth Proposal</title>
+<meta name="description" content="Where your website stands today, what is already working, and exactly what we will do each week, each month and over the next 6 months to bring more Woodla">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#a67c37;--sage-d:#1d150f;--sage-l:#f6efe2;--cream:#faf6ef;--ink:#1d150f;--fh:'Cormorant Garamond',Georgia,serif;--fb:'Montserrat',system-ui,sans-serif}
+:root{--mute:#5d5d57;--line:#e4e1d8;--white:#fff;--good:#4f7d5a;--warn:#c98a2b;--bad:#b4564a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:var(--fh);font-weight:500;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--cream) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font-family:var(--fh);font-size:24px;letter-spacing:.02em}
+nav ul{display:flex;gap:20px;list-style:none;overflow-x:auto;white-space:nowrap;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.hero{background:var(--sage);padding:90px 0 80px;text-align:center}
+.hero .eyebrow{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#2e342a}
+.hero h1{font-size:clamp(40px,7vw,76px);margin:16px 0;color:var(--ink)}
+.hero p{max-width:620px;margin:0 auto 28px;color:#262b22;font-size:19px}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:14px 30px;text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;border-radius:2px}
+.meta{margin-top:26px;font-size:14px;color:#2e342a}
+section{padding:72px 0}
+section.alt{background:var(--white)}
+.tag{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--sage-d);margin-bottom:10px}
+h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:14px}
+.lead{color:var(--mute);max-width:700px;margin-bottom:34px}
+.grid{display:grid;gap:18px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px}
+.alt .card{background:var(--cream)}
+.stat .n{font-family:var(--fh);font-size:50px;line-height:1;color:var(--sage-d)}
+.stat .n small{font-size:18px;color:var(--good);font-family:var(--fb)}
+.stat .l{font-weight:500;margin-top:8px}
+.stat .d{font-size:14px;color:var(--mute);margin-top:4px}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--sage);padding:8px 14px;margin-top:22px;background:var(--sage-l)}
+ul.tick{list-style:none}
+ul.tick li{padding:6px 0 6px 28px;position:relative}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--good);font-weight:600}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+th{text-align:left;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:12px;border-bottom:2px solid var(--line)}
+td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.pill{display:inline-block;font-size:12px;padding:3px 10px;border-radius:20px;font-weight:500}
+.p-hi{background:#f6e0dc;color:var(--bad)}.p-md{background:#faecd2;color:#9a6717}.p-lo{background:var(--sage-l);color:var(--sage-d)}
+.bar{height:12px;background:var(--line);border-radius:8px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;border-radius:8px;animation:g 1.4s ease both}
+@keyframes g{from{width:0}}
+.sp{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.steps{counter-reset:s}
+.steps .card{position:relative;padding-top:54px}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;top:16px;left:24px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:14px}
+.card h3{font-size:25px;margin-bottom:8px}
+.card p{color:var(--mute);font-size:15.5px}
+.shots{columns:2 320px;column-gap:18px}
+.shots figure{break-inside:avoid;margin-bottom:18px;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.shots img{width:100%;display:block}
+.shots figcaption{font-size:13px;color:var(--mute);padding:10px 14px}
+.cta{background:var(--ink);color:#fff;text-align:center}
+.cta h2{color:#fff}.cta p{color:#cfcfc7;max-width:600px;margin:0 auto 26px}
+.cta .btn{background:var(--sage);color:var(--ink)}
+footer{padding:30px 0;text-align:center;font-size:13px;color:var(--mute)}
+.hl{background:var(--sage-l);font-weight:500}
+@media(max-width:640px){body{font-size:16px}section{padding:52px 0}nav ul{gap:14px}.logo{font-size:20px}}
+
+.side{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:2px;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.side a{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:13px;color:var(--mute);padding:6px 12px 6px 8px;border-radius:8px;white-space:nowrap;transition:.2s}
+.side a:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line);flex:none;transition:.2s}
+.side a:hover{color:var(--ink)}
+.side a.on{background:var(--ink);color:#fff}
+.side a.on:before{background:var(--sage)}
+section,header{scroll-margin-top:70px}
+@media(min-width:901px) and (max-width:1420px){.wrap{padding-right:180px}nav .wrap{padding-right:22px}}
+@media(max-width:900px){.side{right:6px;padding:6px 4px}.side a{padding:7px 6px}.side a span{display:none}.side a.on{background:transparent}.side a.on:before{background:var(--ink);transform:scale(1.5)}}
+
+details{background:var(--white);border:1px solid var(--line);border-radius:8px;margin-bottom:12px;overflow:hidden}
+.alt details{background:var(--cream)}
+summary{cursor:pointer;list-style:none;padding:18px 22px;display:flex;align-items:center;gap:14px;font-family:var(--fh);font-size:24px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary .no{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--fb);font-size:14px}
+summary:after{content:"+";margin-left:auto;font-family:var(--fb);font-size:26px;color:var(--sage-d)}
+details[open] summary:after{content:"–"}
+.dbody{padding:0 22px 22px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.dbody h4{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-d);margin-bottom:6px;font-weight:500}
+.dbody ul{list-style:none}.dbody li{padding:4px 0 4px 20px;position:relative;font-size:15.5px;color:var(--mute)}
+.dbody li:before{content:"•";position:absolute;left:4px;color:var(--sage-d)}
+.ver{grid-column:1/-1;background:var(--sage-l);border-radius:6px;padding:10px 14px;font-size:14.5px}
+.tl{position:relative;border-left:2px solid var(--sage);margin-left:12px;padding-left:28px}
+.tl .m{position:relative;margin-bottom:22px}
+.tl .m:before{content:"";position:absolute;left:-37px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--ink);border:3px solid var(--cream)}
+.alt .tl .m:before{border-color:var(--white)}
+.m h3{font-size:27px}.m .tg{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-d)}
+.m ul{list-style:none;margin-top:6px}.m li{padding:3px 0 3px 20px;position:relative;color:var(--mute);font-size:15.5px}
+.m li:before{content:"✓";position:absolute;left:0;color:var(--good)}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:10px}
+.hero .btn.o{color:#161616}
+.side{max-height:92vh;overflow:auto}.side a{padding-top:5px;padding-bottom:5px}
+.why{grid-column:1/-1;background:var(--sage-l);border-left:3px solid var(--sage-d);border-radius:6px;padding:14px 18px}
+.why h4{margin-bottom:4px}.why p{color:var(--ink);font-size:16.5px}
+summary .st{display:block}summary .st small{display:block;font-family:var(--fb);font-size:14.5px;color:var(--mute);font-weight:400;margin-top:3px;line-height:1.35}
+.dbody>div{grid-column:1/-1}.dbody ul{columns:2 340px;column-gap:40px}.dbody li{break-inside:avoid;padding:5px 0 5px 24px;color:#3e3e39;line-height:1.55}.dbody li:before{content:"✓";left:0;color:var(--good);font-weight:600}.dbody h4{margin-bottom:8px}.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.thumbs figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:zoom-in;transition:.2s}
+.thumbs figure:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:left top;display:block}
+.thumbs figcaption{font-size:13.5px;color:var(--mute);padding:10px 14px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(15,15,12,.88);display:flex;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb img{max-width:96vw;max-height:90vh;border-radius:6px;background:#fff}
+.lb b{position:absolute;top:14px;right:22px;color:#fff;font-size:34px;font-weight:300;line-height:1}
+.gh{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-d);margin:28px 0 12px}
+.case{padding:0;overflow:hidden}.case .cb{padding:24px 24px 14px}.case .dom{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-d)}
+.case .big{font-family:var(--fh);font-size:50px;color:var(--sage-d);line-height:1.05;margin:8px 0 2px}.case .bl{font-weight:500}
+.case table{min-width:0;font-size:14px;margin-top:12px}.case th{padding:8px 4px}.case td{padding:8px 4px}.case .up{color:var(--good);font-weight:600;text-align:right}
+.case .thumbs{grid-template-columns:1fr;gap:0}.case .thumbs figure{border:0;border-top:1px solid var(--line);border-radius:0}.case .thumbs img{aspect-ratio:16/7}
+
+.mxs{margin-top:14px}.mx{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.mx b{font-weight:500}.mx em{font-style:normal;color:var(--good);font-weight:600;margin-left:6px}
+
+.tabs{display:flex;gap:6px}.tabs a{text-decoration:none;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:9px 16px;border-radius:30px;color:var(--mute);border:1px solid var(--line)}
+.tabs a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card .tg{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-d);margin-bottom:4px}
+@media(max-width:640px){.tabs a{padding:7px 10px;font-size:11px;letter-spacing:.04em}}
+
+</style>
+</head>
+<body id="top">
+<aside class="side" aria-label="Jump to section"><a href="#snapshot" title="Snapshot"><span>Snapshot</span></a><a href="#fixes" title="Quick Wins"><span>Quick Wins</span></a><a href="#setup" title="Setup Check"><span>Setup Check</span></a><a href="#speed" title="Speed"><span>Speed</span></a><a href="#keywords" title="Keywords"><span>Keywords</span></a><a href="#compare" title="Benchmarks"><span>Benchmarks</span></a><a href="#ai" title="AI Search"><span>AI Search</span></a><a href="#local" title="Local SEO"><span>Local SEO</span></a><a href="#services" title="What We Do"><span>What We Do</span></a><a href="#weekly" title="Weekly Plan"><span>Weekly Plan</span></a><a href="#monthly" title="Monthly Report"><span>Monthly Report</span></a><a href="#roadmap" title="6 Month Plan"><span>6 Month Plan</span></a><a href="#access" title="Getting Started"><span>Getting Started</span></a><a href="#shots" title="Screenshots"><span>Screenshots</span></a></aside><nav><div class="wrap"><div class="logo">Zen Social Club</div><div class="tabs"><a href="index.html">Executive summary</a><a href="audit.html" class="on">In-depth audit</a></div></div></nav>
+<header class="hero" style="padding:60px 0 50px"><div class="wrap"><div class="eyebrow">In-depth audit</div><h1 style="font-size:clamp(34px,5vw,56px)">Zen Social Club &amp; Cigar Lounge: the details</h1><p>Every number, fix, plan and screenshot behind the executive summary.</p><a class="btn" href="index.html">Back to the summary</a><div class="meta">zencigar.com · December 2026</div></div></header>
+<section id="snapshot"><div class="wrap">
+<div class="tag">Snapshot</div>
+<h2>Your website today</h2>
+<p class="lead">Key numbers from our audit tools, explained in plain words.</p>
+<div class="grid g4"><div class="card stat"><div class="n">96</div><div class="l">Accessibility score</div><div class="d">Strong on both mobile and desktop.</div></div><div class="card stat"><div class="n">92</div><div class="l">Google SEO score</div><div class="d">A good base that titles and descriptions will improve.</div></div><div class="card stat"><div class="n">22,200</div><div class="l">Searches a month: cigar lounge near me</div><div class="d">US-wide demand, rated easy (23 out of 100).</div></div></div><div class="note">Numbers come from SEO tools (Semrush, Google PageSpeed, Moz) captured 3 and 4 December 2026. Monthly reports will add exact figures from Google Analytics and Search Console.</div>
+</div></section>
+<section class="alt" id="fixes"><div class="wrap">
+<div class="tag">Technical SEO</div>
+<h2>Quick wins we will fix</h2>
+<p class="lead">These are small clean-ups that help Google and your future members trust the site. We start with the ones closest to sign-ups.</p>
+<div class="tbl"><table><tr><th>What we found</th><th>Pages</th><th>Why it matters</th><th>What we will do</th><th>Priority</th></tr><tr><td>Confirm Google sees the right page</td><td>Homepage</td><td>A basic page request returned a different title from the one a browser shows. It is often harmless, but worth a quick check.</td><td>Check the hosting files and the Search Console security report, then confirm the result.</td><td><span class="pill p-hi">High</span></td></tr><tr><td>Contact details and hours</td><td>Footer</td><td>The footer shows a Miami address, a (305) 555 number and Mon to Sat 4 PM to 12 AM. The page says Woodland Hills and open 24 hours.</td><td>Use one correct address, phone, email and hours everywhere. This matters a lot for local search.</td><td><span class="pill p-hi">High</span></td></tr><tr><td>Page title and description</td><td>Homepage</td><td>The title is just "ZEN CIGAR LOUNGE" and we did not see a description.</td><td>Write a clear title and description with Woodland Hills, cigar lounge and 24-hour workspace.</td><td><span class="pill p-hi">High</span></td></tr><tr><td>Slow main image on phones</td><td>Homepage</td><td>The main content takes 38.1 s on mobile and 6.4 s on desktop.</td><td>Compress and resize the hero media, and load it first.</td><td><span class="pill p-hi">High</span></td></tr><tr><td>Items from the Semrush site audit</td><td>24</td><td>The audit shows 12 errors and 12 warnings across the 14 pages, with a site health of 85%.</td><td>Review each one in week 1 and fix the ones that matter.</td><td><span class="pill p-md">Medium</span></td></tr><tr><td>One consistent business name</td><td>Site-wide</td><td>The site uses Zen Social Club &amp; Cigar Lounge, ZEN CIGAR LOUNGE and Zen Cigar Lounge.</td><td>Pick one main name and use it everywhere, including future listings.</td><td><span class="pill p-md">Medium</span></td></tr><tr><td>Social icons</td><td>Footer</td><td>Most social icons link to # instead of a profile. Only Instagram has a real link.</td><td>Link the real profiles or remove the unused icons.</td><td><span class="pill p-md">Medium</span></td></tr><tr><td>Links to review</td><td>318 sites</td><td>Moz shows a medium spam score of 37 out of 100 for the link profile.</td><td>Review the links by hand. We never disavow just because a tool flags them.</td><td><span class="pill p-lo">Low</span></td></tr></table></div><div class="note">We only mark a fix as done after we test the live page and run a new check. Nothing goes live without your approval.</div>
+</div></section>
+<section id="setup"><div class="wrap">
+<div class="tag">Technical health</div>
+<h2>Your setup check: easy early wins</h2>
+<p class="lead">A few free Google tools show us exactly what people search for and which pages bring sign-ups. We confirm each one in week 1.</p>
+<div class="tbl"><table><tr><th>Item</th><th>Status</th><th>Why it matters</th></tr><tr><td><b>Google Search Console</b></td><td><span class="pill p-md">Confirm in week 1</span></td><td>Shows the searches people use to find you, and any security messages from Google.</td></tr><tr><td><b>Google Analytics (GA4)</b></td><td><span class="pill p-md">Confirm in week 1</span></td><td>Counts visitors and interest-list sign-ups so we can show real results.</td></tr><tr><td><b>Interest-list tracking</b></td><td><span class="pill p-md">Confirm in week 1</span></td><td>The Join buttons open a Google Form. We make sure each sign-up is counted.</td></tr><tr><td><b>Google Business Profile</b></td><td><span class="pill p-md">Confirm in week 1</span></td><td>We check eligibility for a members-only venue and whether one already exists.</td></tr><tr><td><b>Accessibility and SEO scores</b></td><td><span class="pill p-lo">96 / 92</span></td><td>Google's own test rates both in the green zone on mobile and desktop.</td></tr><tr><td><b>Mobile speed</b></td><td><span class="pill p-md">64 / 100</span></td><td>The main image is the early win. Desktop is 66.</td></tr></table></div>
+</div></section>
+<section class="alt" id="speed"><div class="wrap">
+<div class="tag">Website speed</div>
+<h2>Making your site faster</h2>
+<p class="lead">Most visitors browse on their phone, and the main content takes the longest to appear. This is the biggest early opportunity.</p>
+<div class="grid g2"><div class="card"><h3>Mobile</h3><div class="sp"><span>Score</span><span><b>64</b> / 100</span></div><div class="bar"><i style="width:64%;background:var(--warn)"></i></div><p>First content shows: 1.7 s · Main content loads: 38.1 s · Blocking time: 80 ms · Speed Index: 15.3 s</p></div><div class="card"><h3>Desktop</h3><div class="sp"><span>Score</span><span><b>66</b> / 100</span></div><div class="bar"><i style="width:66%;background:var(--warn)"></i></div><p>First content shows: 0.4 s (great) · Main content loads: 6.4 s · Blocking time: 90 ms · Speed Index: 4.2 s</p></div></div><div class="card" style="margin-top:18px"><h3>How we will speed it up</h3><ul class="tick"><li>Find the exact image or video that loads last, likely the large hero</li><li>Compress and resize the hero media and use modern formats</li><li>Use a lightweight image on phones instead of heavy video</li><li>Load images below the first screen only when needed</li><li>Review WordPress plugins and Elementor add-ons, then re-test mobile and desktop</li></ul></div><div class="note">Scores are from Google PageSpeed on 4 December 2026, lab tests with no real-user data yet. We re-test first and compare before and after.</div>
+</div></section>
+<section id="keywords"><div class="wrap">
+<div class="tag">Keywords</div>
+<h2>What members and visitors search for</h2>
+<p class="lead">These are starting ideas from your research. We confirm each one against the real offer and the Woodland Hills area before using it.</p>
+<div class="grid g2"><div class="card"><h3>Cigar lounge searches</h3><div class="tbl"><table><tr><th>Search</th><th>Monthly</th><th>Difficulty</th></tr><tr><td>cigar lounge near me</td><td>22,200</td><td>23</td></tr><tr><td>cigar lounge</td><td>18,100</td><td>60</td></tr><tr><td>cigar lounges near me</td><td>1,900</td><td>46</td></tr><tr><td>cigar lounge that has food</td><td>1,300</td><td>53</td></tr><tr><td>lit cigar lounge</td><td>720</td><td>29</td></tr></table></div></div><div class="card"><h3>Private social club searches</h3><div class="tbl"><table><tr><th>Search</th><th>Monthly</th><th>Difficulty</th></tr><tr><td>private social club</td><td>590</td><td>45</td></tr><tr><td>private social clubs</td><td>320</td><td>49</td></tr><tr><td>private social clubs near me</td><td>210</td><td>36</td></tr></table></div></div><div class="card"><h3>Membership searches</h3><div class="tbl"><table><tr><th>Search</th><th>Monthly</th><th>Difficulty</th></tr><tr><td>cigar lounges with memberships</td><td>210</td><td>3</td></tr><tr><td>cigar lounge membership</td><td>10</td><td>n/a</td></tr><tr><td>cigar lounge memberships</td><td>10</td><td>n/a</td></tr></table></div></div></div><div class="note">Numbers are US-wide. Difficulty is out of 100, lower is easier. Local terms are run in week 1.</div><div class="card" style="margin-top:18px"><h3>Page plan</h3><p>Give the homepage the main lounge and workspace themes, a membership page the private-club and membership terms, and a Woodland Hills page the local terms. Run searches such as cigar lounge Woodland Hills and San Fernando Valley in week 1 before targeting them.</p></div>
+</div></section>
+<section class="alt" id="compare"><div class="wrap">
+<div class="tag">Benchmarks</div>
+<h2>How similar businesses are doing</h2>
+<p class="lead">The closest benchmarks are club-style venues, not online cigar shops. Two nearby lounges and one famous social club show what is possible.</p>
+<div class="tbl"><table><tr><th>Measure</th><th class="hl">Zen</th><th>STIXX (Woodland Hills)</th><th>Havana Room</th><th>Soho House</th></tr><tr><td>Organic traffic (est.)</td><td class="hl">no data yet</td><td>0</td><td>no data</td><td>351K</td></tr><tr><td>Ranking keywords</td><td class="hl">no data yet</td><td>3</td><td>no data</td><td>26.7K</td></tr><tr><td>Websites linking in</td><td class="hl">318</td><td>347</td><td>1.9K</td><td>28.8K</td></tr><tr><td>Backlinks</td><td class="hl">861</td><td>523</td><td>2K</td><td>378.3K</td></tr><tr><td>AI visibility</td><td class="hl">no data yet</td><td>14</td><td>0</td><td>69</td></tr></table></div><div class="thumbs" style="margin-top:24px"><figure><img loading="lazy" src="assets/competitor-stixx.png" alt="STIXX: domain overview"><figcaption>STIXX: domain overview</figcaption></figure><figure><img loading="lazy" src="assets/competitor-havanaroom.png" alt="Havana Room: domain overview"><figcaption>Havana Room: domain overview</figcaption></figure><figure><img loading="lazy" src="assets/competitor-sohohouse.png" alt="Soho House: domain overview"><figcaption>Soho House: domain overview</figcaption></figure></div><div class="note">Insight: STIXX and Havana Room have almost no search visibility either, so steady local pages and a Google Business Profile can make Zen competitive quickly. Soho House is a long-term model, not a 3-month target. Online retailers such as Cigars International (277.5K) and Famous Smoke (46.9K) sell cigars online, so we do not use them as targets. All figures are Semrush estimates.</div>
+</div></section>
+<section id="ai"><div class="wrap">
+<div class="tag">AI search</div>
+<h2>Showing up in AI answers</h2>
+<p class="lead">More people now ask ChatGPT, Google AI and Gemini where to find a private lounge. Semrush has no AI data for Zen yet, so week 1 records a dated baseline.</p>
+<div class="tbl"><table style="min-width:420px"><tr><th>Platform</th><th>Mentions</th><th>Pages cited</th></tr><tr><td>ChatGPT</td><td>no data yet</td><td>no data yet</td></tr><tr><td>Google AI Overview</td><td>no data yet</td><td>no data yet</td></tr><tr><td>Google AI Mode</td><td>no data yet</td><td>no data yet</td></tr><tr><td>Gemini</td><td>no data yet</td><td>no data yet</td></tr></table></div><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Clear answers</h3><p>A FAQ with real answers on membership, hours, guests and the age policy.</p></div><div class="card"><h3>Consistent details</h3><p>Same name, address, hours and phone everywhere, so AI tools can trust them.</p></div><div class="card"><h3>Trusted mentions</h3><p>Genuine mentions from local press, cigar blogs and venue listings, plus valid local business markup.</p></div></div>
+</div></section>
+<section class="alt" id="local"><div class="wrap">
+<div class="tag">Local and authority</div>
+<h2>Being easy to find nearby</h2>
+
+<div class="grid g2" style="margin-top:24px"><div class="card"><h3>Google Business Profile</h3><ul class="tick"><li>Check if a profile already exists, never a duplicate</li><li>Confirm the address and hours (the site footer currently shows Miami, FL)</li><li>Check profile rules for members-only venues, and add only approved photos</li></ul></div><div class="card"><h3>Local pages and mentions</h3><ul class="tick"><li>Add a Woodland Hills and San Fernando Valley page once the real details are confirmed</li><li>Seek mentions from local press, cigar blogs and event listings</li><li>Keep the age and eligibility notice clear and visible</li></ul></div></div>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="tag">What we do</div>
+<h2>Our complete SEO plan</h2>
+<p class="lead">Everything we will plan, do, test and report. Tap each item to see the details.</p>
+<div class="grid g4" style="margin-bottom:26px"><div class="card stat"><div class="n">2</div><div class="l">Blogs every week</div></div><div class="card stat"><div class="n">1</div><div class="l">Clear report every month</div></div><div class="card stat"><div class="n">4</div><div class="l">Quarterly strategy reviews a year</div></div><div class="card stat"><div class="n">100%</div><div class="l">Fixes tested before marked done</div></div></div><details open><summary><span class="no">1</span><span class="st">On-page SEO<small>Pages explain one topic clearly</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>Each page clearly explains one topic, so Google shows it for the right searches and visitors know exactly what to expect.</p></div><div><h4>What we will do</h4><ul class=""><li>Review the homepage, membership page, contact details and key content</li><li>Research search intent and choose one main keyword per page</li><li>Write unique titles and meta descriptions</li><li>Improve headings, content, FAQs and image descriptions (alt text)</li><li>Strengthen internal links and calls to action</li><li>Check canonical tags and indexing; add schema only when it matches the page</li></ul></div><div class="ver"><b>How we check it:</b> We review the live page on mobile and desktop, inspect metadata and links, then run a follow-up crawl.</div></div></details><details><summary><span class="no">2</span><span class="st">Technical SEO<small>Google can read your whole site</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>Fixing the small clean-ups lets Google read your whole site properly and stops visitors landing on broken or missing pages.</p></div><div><h4>What we will do</h4><ul class=""><li>Export and confirm every affected URL</li><li>Fix missing meta descriptions and long titles</li><li>Fix broken links and missing (404) pages</li><li>Review thin pages and URL structure</li><li>Check indexing, canonicals, sitemap and robots rules</li></ul></div><div class="ver"><b>How we check it:</b> We test every live URL, redirect and the interest-list and contact flow, then re-crawl before marking a fix done.</div></div></details><details><summary><span class="no">3</span><span class="st">Website speed and mobile<small>Faster pages, more sign-ups</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>Most people browse on their phone and leave slow pages, so faster loading means more people stay and join the interest list.</p></div><div><h4>What we will do</h4><ul class=""><li>Fresh tests on the homepage and key pages</li><li>Optimise the biggest image first</li><li>Compress images, use modern formats and right sizes</li><li>Review extra apps, scripts, pop-ups and tracking tags</li><li>Delay non-urgent scripts, tidy CSS, JavaScript and fonts</li></ul></div><div class="ver"><b>How we check it:</b> We compare the same pages before and after (Performance, LCP, FCP, TBT, Speed Index, CLS) and test the interest form and menus.</div></div></details><details><summary><span class="no">4</span><span class="st">Keyword research and strategy<small>Right people, not random traffic</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>We target the exact words people type, so you attract people looking for what you offer, not random visitors.</p></div><div><h4>What we will do</h4><ul class=""><li>Confirm the real offer and the Woodland Hills area</li><li>Research local and national keywords</li><li>Group by intent: near me, membership, workspace, info, cost</li><li>Check volume, difficulty and current ranking</li><li>Map one main intent to each page and avoid pages competing with each other</li></ul></div><div class="ver"><b>How we check it:</b> We track priority keywords and landing pages every month.</div></div></details><details><summary><span class="no">5</span><span class="st">Local SEO<small>Be found by people nearby</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>When someone nearby searches for your service, a complete profile helps Zen Social Club appear with its address, reviews and website link.</p></div><div><h4>What we will do</h4><ul class=""><li>Check if a Google Business Profile already exists; improve it, or set it up correctly</li><li>Confirm name, address, phone, website, hours, categories, services, photos, membership link</li><li>Check and resolve duplicate profiles</li><li>Show location details clearly on the website and keep them consistent</li><li>Monitor profile views, calls and direction requests</li></ul></div><div class="ver"><b>How we check it:</b> We check the profile is accurate and live, and watch calls, directions and website clicks.</div></div></details><details><summary><span class="no">6</span><span class="st">Off-page SEO and link building<small>More trust from Google</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>Trusted websites linking to you tell Google that Zen Social Club is reliable. This lifts your authority in a safe, lasting way.</p></div><div><h4>What we will do</h4><ul class=""><li>Export and review all backlinks and referring domains</li><li>Check relevance, quality and anchor text</li><li>Look into suspicious links before any action</li><li>Earn genuine mentions from local and industry sites</li><li>Track the new links we earn</li></ul></div><div class="ver"><b>How we check it:</b> We use only genuine, safe link building, and every decision is backed by evidence.</div></div></details><details><summary><span class="no">7</span><span class="st">AI search visibility<small>Be mentioned by AI tools</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>More people now ask ChatGPT and Google AI for advice. Clear, consistent information helps AI tools mention and cite Zen Social Club.</p></div><div><h4>What we will do</h4><ul class=""><li>Write clear explanations and FAQs</li><li>Keep business and practitioner details consistent everywhere</li><li>Add valid schema and original, reviewed content</li><li>Earn genuine mentions</li><li>Monitor mentions and cited pages monthly</li></ul></div><div class="ver"><b>How we check it:</b> We track the same AI numbers every month: visibility, mentions and cited pages.</div></div></details><details><summary><span class="no">8</span><span class="st">Content: 2 blogs every week<small>New visitors every week</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>Helpful blogs answer the questions people ask before they join. They build trust and bring in new visitors every week.</p></div><div><h4>What we will do</h4><ul class=""><li>Research search intent and check existing content</li><li>Prepare an outline and write original information</li><li>Get owner approval for any tobacco, alcohol or age-related wording</li><li>Add headings, images, FAQs and internal links</li><li>Optimise metadata, publish and check the live page</li><li>Update useful older pages instead of making duplicates</li></ul></div><div class="ver"><b>How we check it:</b> We confirm each blog is live, indexed and linked, then watch how it performs.</div></div></details><details><summary><span class="no">9</span><span class="st">Competitor analysis<small>Find the gaps first</small></span></summary><div class="dbody"><div class="why"><h4>Why it helps</h4><p>Seeing what similar businesses rank for shows us gaps we can fill first, so we work from facts instead of guessing.</p></div><div><h4>What we will do</h4><ul class=""><li>Review the competitors you named</li><li>Add real local competitors from search results</li><li>Compare offers, keywords, content, backlinks, mobile experience and technical health</li><li>Turn gaps into an action list</li></ul></div><div class="ver"><b>How we check it:</b> We use original ideas and focus only on the area you really serve.</div></div></details>
+</div></section>
+<section class="alt" id="weekly"><div class="wrap">
+<div class="tag">Weekly plan</div>
+<h2>What happens every week</h2>
+<p class="lead">A steady routine so work keeps moving and nothing is missed.</p>
+<div class="tbl"><table><tr><th>When</th><th>Focus</th><th>What we do</th></tr><tr><td><b>Start of week</b></td><td>Review</td><td>Check performance, new technical issues and indexing. Pick the priority pages and keywords for the week.</td></tr><tr><td><b>Early week</b></td><td>On-page and technical</td><td>Update titles, descriptions, content, FAQs and internal links. Fix broken links, 404s and redirects.</td></tr><tr><td><b>Mid week</b></td><td>Content</td><td>Write, review and publish the week's 2 blogs (once approvals are in).</td></tr><tr><td><b>Late week</b></td><td>Local and off-page</td><td>Google Business Profile work, citations, outreach and link tracking.</td></tr><tr><td><b>End of week</b></td><td>Check and track</td><td>Test live pages and key links, update the tracker: completed, pending, blocked.</td></tr></table></div><div class="note">This is a typical week. Exact days may change with approvals and priorities.</div>
+</div></section>
+<section id="monthly"><div class="wrap">
+<div class="tag">Monthly and quarterly</div>
+<h2>Your monthly report</h2>
+<p class="lead">One clear report each month. It keeps work done and results separate, so you always know what we did and what it achieved.</p>
+<div class="grid g2"><div class="card"><h3>Work completed</h3><ul class="tick"><li>Pages updated and fixes verified</li><li>Blogs published</li><li>Keywords researched</li><li>Local work done</li><li>Outreach and links earned</li></ul></div><div class="card"><h3>Results</h3><ul class="tick"><li>Google clicks, impressions, CTR, average position</li><li>Visitors, sessions and top landing pages</li><li>Interest-list sign-ups (where tracking works)</li><li>Keyword movement and PageSpeed</li><li>Technical health, backlinks and AI trends</li></ul></div></div><div class="grid g3" style="margin-top:18px"><div class="card"><h3>What improved</h3><p>Wins and the pages or searches behind them.</p></div><div class="card"><h3>What needs attention</h3><p>Blockers and what we plan to do about them.</p></div><div class="card"><h3>Next steps</h3><p>Next month's actions and anything we need from you.</p></div></div><div class="card" style="margin-top:18px"><h3>Every quarter</h3><p>We re-check keyword strategy, competitors, a full technical crawl, mobile experience and content performance, then set the next priorities.</p></div>
+</div></section>
+<section class="alt" id="roadmap"><div class="wrap">
+<div class="tag">6 month roadmap</div>
+<h2>Your first 6 months, month by month</h2>
+<p class="lead">From fixing the foundation to growing sign-ups: a clear plan so you always know what happens next. Tap a month to see the details.</p>
+<details open><summary><span class="no">1</span><span class="st">Month 1 · Foundation</span></summary><div class="dbody"><div><ul class=""><li>Get secure access: Search Console, Analytics, website, Google Business Profile</li><li>Confirm address, hours, membership rules and the sign-up link</li><li>Record the baseline and set up sign-up tracking</li><li>Fix missing meta descriptions, long titles, broken links and 404s</li><li>Fresh speed tests; check Google Business Profile; build keyword map</li></ul></div></div></details><details><summary><span class="no">2</span><span class="st">Month 2 · Speed and key pages</span></summary><div class="dbody"><div><ul class=""><li>Start speed work: images, scripts, pop-ups and chat</li><li>Improve the homepage and membership page</li><li>Add FAQs, image descriptions and internal links</li><li>Start 2 blogs a week</li><li>Finish Google Business Profile setup</li></ul></div></div></details><details><summary><span class="no">3</span><span class="st">Month 3 · Local and structure</span></summary><div class="dbody"><div><ul class=""><li>Update remaining pages</li><li>Review URL structure; redirect only where worthwhile</li><li>Add trusted directory listings</li><li>Start a safe review-request process</li><li>First quarterly review</li></ul></div></div></details><details><summary><span class="no">4</span><span class="st">Month 4 · Content growth</span></summary><div class="dbody"><div><ul class=""><li>Build blog groups around lounge life, workspace and membership</li><li>Review backlinks and begin outreach</li><li>Strengthen FAQs and explanations for AI search</li><li>Add location pages only if you genuinely serve those areas</li></ul></div></div></details><details><summary><span class="no">5</span><span class="st">Month 5 · Authority and sign-ups</span></summary><div class="dbody"><div><ul class=""><li>Keep earning relevant links and mentions</li><li>Use Search Console data to improve top pages</li><li>Improve calls to action and the sign-up path</li><li>Re-test speed and technical health</li></ul></div></div></details><details><summary><span class="no">6</span><span class="st">Month 6 · Review and next plan</span></summary><div class="dbody"><div><ul class=""><li>Second quarterly review: keywords, competitors, content, mobile</li><li>Compare 6-month results against the baseline</li><li>Refresh older blogs and winning pages</li><li>Agree the plan for the next 6 months</li></ul></div></div></details>
+</div></section>
+<section id="access"><div class="wrap">
+<div class="tag">Getting started</div>
+<h2>What we need from you</h2>
+
+<div class="grid g2" style="margin-top:24px"><div class="card"><h3>Access and information</h3><ul class="tick"><li>Search Console, Analytics, website and Google Business Profile access</li><li>Confirmed address, hours, membership rules and age policy</li><li>Sign-up form and conversion tracking details</li></ul></div><div class="card"><h3>Approvals</h3><ul class="tick"><li>Approved lounge, age and tobacco wording for blogs</li><li>Permission to use real lounge photos and member quotes</li><li>One contact person for approvals</li></ul></div></div><div class="note">We will guide you to share access securely.</div>
+</div></section>
+<section class="alt" id="shots"><div class="wrap">
+<div class="tag">Proof</div>
+<h2>Proof behind the numbers</h2>
+<p class="lead">The data in this report comes from these tools. Tap any image to enlarge.</p>
+<div class="gh">Your website</div><div class="thumbs"><figure><img loading="lazy" src="assets/homepage.png" alt="Homepage"><figcaption>Homepage</figcaption></figure></div><div class="gh">Overview</div><div class="thumbs"><figure><img loading="lazy" src="assets/overview-us.png" alt="Domain overview: United States"><figcaption>Domain overview: United States</figcaption></figure><figure><img loading="lazy" src="assets/organic-rankings.png" alt="Organic rankings"><figcaption>Organic rankings</figcaption></figure><figure><img loading="lazy" src="assets/moz-scores.png" alt="Moz domain and page scores"><figcaption>Moz domain and page scores</figcaption></figure></div><div class="gh">Website speed</div><div class="thumbs"><figure><img loading="lazy" src="assets/speed-mobile.png" alt="PageSpeed: mobile"><figcaption>PageSpeed: mobile</figcaption></figure><figure><img loading="lazy" src="assets/speed-desktop.png" alt="PageSpeed: desktop"><figcaption>PageSpeed: desktop</figcaption></figure></div><div class="gh">Keywords</div><div class="thumbs"><figure><img loading="lazy" src="assets/keywords-cigar-lounge.png" alt="Cigar lounge keywords"><figcaption>Cigar lounge keywords</figcaption></figure><figure><img loading="lazy" src="assets/keywords-social-club.png" alt="Private social club keywords"><figcaption>Private social club keywords</figcaption></figure><figure><img loading="lazy" src="assets/keywords-membership.png" alt="Membership keywords"><figcaption>Membership keywords</figcaption></figure></div><div class="gh">Competitors</div><div class="thumbs"><figure><img loading="lazy" src="assets/competitor-stixx.png" alt="STIXX overview"><figcaption>STIXX overview</figcaption></figure><figure><img loading="lazy" src="assets/competitor-havanaroom.png" alt="Havana Room overview"><figcaption>Havana Room overview</figcaption></figure><figure><img loading="lazy" src="assets/competitor-sohohouse.png" alt="Soho House overview"><figcaption>Soho House overview</figcaption></figure><figure><img loading="lazy" src="assets/competitor-cigarsinternational.png" alt="Cigars International overview"><figcaption>Cigars International overview</figcaption></figure><figure><img loading="lazy" src="assets/competitor-famoussmoke.png" alt="Famous Smoke overview"><figcaption>Famous Smoke overview</figcaption></figure></div><div class="gh">Our work</div><div class="thumbs"><figure><img loading="lazy" src="assets/portfolio-lav-kids.png" alt="lav-kids.com: Search Console"><figcaption>lav-kids.com: Search Console</figcaption></figure><figure><img loading="lazy" src="assets/portfolio-missnella.png" alt="us.missnella.com: Search Console"><figcaption>us.missnella.com: Search Console</figcaption></figure><figure><img loading="lazy" src="assets/portfolio-skylinestone.png" alt="skylinestoneproducts.com: Search Console"><figcaption>skylinestoneproducts.com: Search Console</figcaption></figure></div>
+</div></section>
+<section class="cta"><div class="wrap"><h2>Ready when you are</h2><p>Everything above is a clear plan with clear numbers. Let's start.</p><a class="btn" href="index.html">Back to the executive summary</a></div></section>
+<footer><div class="wrap">SEO Audit &amp; Growth Proposal for Zen Social Club &amp; Cigar Lounge · December 2026</div></footer>
+<script>
+(function(){var links=[].slice.call(document.querySelectorAll('.side a'));
+var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.remove('on')});map[e.target.id].classList.add('on')}})},{rootMargin:'-40% 0px -55% 0px'});
+Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});})();
+
+
+(function(){document.querySelectorAll('.thumbs img').forEach(function(im){im.addEventListener('click',function(){
+var o=document.createElement('div');o.className='lb';o.innerHTML='<b>&times;</b><img src="'+im.src+'" alt="'+(im.alt||'')+'">';
+function c(){o.remove();document.removeEventListener('keydown',k)}function k(e){if(e.key==='Escape')c()}
+o.addEventListener('click',c);document.addEventListener('keydown',k);document.body.appendChild(o)})})})();
+</script>
+</body>
+</html>
